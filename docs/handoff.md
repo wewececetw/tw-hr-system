@@ -13,20 +13,21 @@
 
 ## 進度
 
-- **已完成：** tutor 導入；骨架／CI；repo 公開＋免責；第 1 步規格＋法規（已 commit）
-- **進行中：** （無）
-- **下一步：** 模組 1 — 員工／部門／JWT（先講再寫）
+- **已完成：** 骨架／法規；規格拍板（Admin 超管、HR+Manager 聯集、離職規則）
+- **進行中：** `feature/hr-emp` — Domain 實體已 commit（尚未 push／設 upstream）
+- **下一步：** push 分支；下一刀 Infrastructure 或 API（先講再寫）
 
 ## 今天／本次
 
-- 驗收 OK 並 commit：`docs/spec.md`、`docs/laws/*`、忽略 `web/.vscode`
+- 分支：`feature/hr-emp`
+- Domain TDD 已綠並 commit：`Department`／`Employee`
 
 ## 學生卡過、需鞏固
 
-- Clean Architecture 分層
+- Clean Architecture 分層（剛開始碰 Domain）
 - JWT 實作
 - 法規閱讀與對條號寫測
 
 ## 開場句
 
-先讀本檔。規格／法規已過關：從模組 1 開始，先說明再等 OK。
+先讀本檔。若在 `feature/hr-emp`：先確認 Domain 測綠與實體，再決定下一刀（EF／API 先講）。對話已長，建議新開對話接續。
