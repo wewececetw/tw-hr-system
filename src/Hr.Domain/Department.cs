@@ -2,9 +2,14 @@ namespace Hr.Domain;
 
 public sealed class Department
 {
-    public Guid Id { get; }
-    public string Code { get; }
-    public string Name { get; }
+    public Guid Id { get; private set; }
+    public string Code { get; private set; } = "";
+    public string Name { get; private set; } = "";
+
+    // EF Core 讀回資料時用
+    private Department()
+    {
+    }
 
     private Department(Guid id, string code, string name)
     {

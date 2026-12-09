@@ -2,13 +2,18 @@ namespace Hr.Domain;
 
 public sealed class Employee
 {
-    public Guid Id { get; }
-    public string EmployeeNumber { get; }
-    public string Name { get; }
-    public DateOnly HireDate { get; }
-    public Guid DepartmentId { get; }
-    public string Title { get; }
+    public Guid Id { get; private set; }
+    public string EmployeeNumber { get; private set; } = "";
+    public string Name { get; private set; } = "";
+    public DateOnly HireDate { get; private set; }
+    public Guid DepartmentId { get; private set; }
+    public string Title { get; private set; } = "";
     public bool IsActive { get; private set; }
+
+    // EF Core 讀回資料時用
+    private Employee()
+    {
+    }
 
     private Employee(
         Guid id,

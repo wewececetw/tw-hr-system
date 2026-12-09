@@ -15,7 +15,7 @@
 | 層 | 技術 |
 |---|---|
 | API | ASP.NET Core（本機 SDK 為 **.NET 11**；原訂 10，以本機可跑為準） |
-| Domain / Infra | classlib，`net11.0`；DB 鎖定 **SQL Server**（尚未接） |
+| Domain / Infra | classlib，`net11.0`；EF Core + **SQL Server**（Repository 已接） |
 | 測試 | xUnit（後端）、Vitest（Angular） |
 | 前端 | Angular 21（`web/`） |
 | CI | GitHub Actions：`dotnet build`／`dotnet test`／Vitest |
@@ -23,12 +23,17 @@
 ## 怎麼跑起來
 
 ```bash
+# （可選）本機 SQL Server：Docker
+docker compose up -d
+# 連線字串見 src/Hr.Api/appsettings.Development.json
+# 建表可暫時用：在有連線時呼叫 db.Database.EnsureCreated()（之後再改 Migration）
+
 # 後端
 dotnet restore Hr.slnx
 dotnet run --project src/Hr.Api
-# 瀏覽 GET http://localhost:5xxx/health（port 見 launchSettings）
+# 瀏覽 GET http://localhost:5077/health
 
-# 後端測試
+# 後端測試（Infrastructure 測用 SQLite 記憶體，不必開 Docker）
 dotnet test Hr.slnx
 
 # 前端
