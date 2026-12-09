@@ -48,8 +48,8 @@ tw-hr-system/
   tests/Hr.Api.Tests/
   web/                    # Angular + Vitest
   docs/handoff.md         # 學習進度
-  docs/spec.md            # （第 1 步）
-  docs/laws/              # （第 1 步）RAG 知識庫
+  docs/spec.md            # 系統規格
+  docs/laws/              # 法規原文（RAG 知識庫）
   .github/workflows/ci.yml
 ```
 
@@ -58,6 +58,7 @@ tw-hr-system/
 | 模組 | 狀態 |
 |---|---|
 | 0. 專案骨架（/health、CI） | 完成 |
+| 規格＋法規 docs | 完成 |
 | 1. 員工／部門／JWT | 未開始 |
 | 2. 請假簽核 | 未開始 |
 | 3. 排班出勤 | 未開始 |
@@ -71,7 +72,7 @@ tw-hr-system/
 - [x] **0a.** 程度確認
 - [x] **0b.** 選定 DB＝SQL Server
 - [x] **1.** 專案骨架驗收
-- [ ] **2.** 規格＋法規 docs
+- [x] **2.** 規格＋法規 docs
 - [ ] **3.** 模組 1：員工／部門／JWT
 - [ ] **4.** 模組 2：請假簽核
 - [ ] **5.** 模組 3：排班出勤
