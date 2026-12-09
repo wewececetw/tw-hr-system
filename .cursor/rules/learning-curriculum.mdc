@@ -1,0 +1,9 @@
+---
+description: 學習契約：課綱順序、一次一題、進度寫 handoff
+alwaysApply: true
+---
+
+課綱見 `README.md`；細節以 canonical `hr-teacher`。
+一次一題、先帶寫法再出題；OK 才寫碼。
+進度寫 `docs/handoff.md`；新對話先讀它。
+對照：mini-admin-lab。個資禁進 git：`repo-secret-hygiene`。

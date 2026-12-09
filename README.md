@@ -1,0 +1,78 @@
+# tw-hr-system
+
+符合台灣勞動法規的人資系統（面試作品）；之後可接「問人資」RAG。
+
+## 技術
+
+| 層 | 技術 |
+|---|---|
+| API | ASP.NET Core（本機 SDK 為 **.NET 11**；原訂 10，以本機可跑為準） |
+| Domain / Infra | classlib，`net11.0`；DB 鎖定 **SQL Server**（尚未接） |
+| 測試 | xUnit（後端）、Vitest（Angular） |
+| 前端 | Angular 21（`web/`） |
+| CI | GitHub Actions：`dotnet build`／`dotnet test`／Vitest |
+
+## 怎麼跑起來
+
+```bash
+# 後端
+dotnet restore Hr.slnx
+dotnet run --project src/Hr.Api
+# 瀏覽 GET http://localhost:5xxx/health（port 見 launchSettings）
+
+# 後端測試
+dotnet test Hr.slnx
+
+# 前端
+cd web && npm install && npm start
+# 前端測試
+cd web && npm test -- --watch=false
+```
+
+## 專案結構
+
+```
+tw-hr-system/
+  src/Hr.Api/             # HTTP、JWT（之後）、組裝 DI
+  src/Hr.Domain/          # 法規商業規則（LeaveCalculator 等）
+  src/Hr.Infrastructure/  # EF／SQL Server、外部服務
+  tests/Hr.Domain.Tests/
+  tests/Hr.Api.Tests/
+  web/                    # Angular + Vitest
+  docs/handoff.md         # 學習進度
+  docs/spec.md            # （第 1 步）
+  docs/laws/              # （第 1 步）RAG 知識庫
+  .github/workflows/ci.yml
+```
+
+## 模組進度
+
+| 模組 | 狀態 |
+|---|---|
+| 0. 專案骨架（/health、CI） | 完成 |
+| 1. 員工／部門／JWT | 未開始 |
+| 2. 請假簽核 | 未開始 |
+| 3. 排班出勤 | 未開始 |
+| 4. 報表 | 未開始 |
+| （之後）問人資 RAG | 先不做 |
+
+## 課綱進度
+
+> 節奏：分層多講、JWT 從零帶做、法規邊讀邊寫。
+
+- [x] **0a.** 程度確認
+- [x] **0b.** 選定 DB＝SQL Server
+- [x] **1.** 專案骨架驗收
+- [ ] **2.** 規格＋法規 docs
+- [ ] **3.** 模組 1：員工／部門／JWT
+- [ ] **4.** 模組 2：請假簽核
+- [ ] **5.** 模組 3：排班出勤
+- [ ] **6.** 模組 4：報表
+
+## 怎麼上課
+
+- 一次一小步；先聽說明，說 OK 再寫碼
+- 「提示」／「看答案」／「你寫」
+- 過關＝能逐行解釋
+
+進度：[`docs/handoff.md`](docs/handoff.md)

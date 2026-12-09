@@ -1,0 +1,31 @@
+# Build
+**/bin/
+**/obj/
+**/TestResults/
+**/dist/
+**/out/
+
+# Dependencies
+**/node_modules/
+**/packages/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# Secrets
+.env
+.env.*
+**/appsettings.*.local.json
+*.pfx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / cache
+*.log
+*.cache
+web/coverage/
+**/.angular/

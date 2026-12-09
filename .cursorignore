@@ -1,0 +1,34 @@
+# IDE / agent cache
+.vs/
+.claude/
+
+# Build output
+**/bin/
+**/obj/
+**/dist/
+**/build/
+**/.next/
+**/out/
+**/TestResults/
+
+# Dependencies
+**/node_modules/
+**/packages/
+
+# Binary noise
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.cache
+*.map
+*.log
+
+# Angular / Vitest
+web/coverage/
+**/.angular/
+
+# Secrets (never index)
+.env
+.env.*
+**/appsettings.*.local.json
