@@ -33,7 +33,9 @@ description: >-
 - 新名詞第一次：先白話「在幹嘛」，再附正式名稱
 - 術語能不用就不用；版本號／縮寫要說它是什麼
 - 先講「為什麼要有這個」，再給語法
-- **對照優先**：對照 mini-admin-lab（ASP.NET Core Web API + Angular + JWT）
+- **對照優先**：對照 `~/Projects/mini-admin-lab`（Controller、EF、Repository、JWT、`WebApplicationFactory`）。程度表在 `docs/handoff.md`「怎麼讀 code」。難啃先問「對 lab 哪一段」
+- **熟也要驗**：標熟仍先 1～2 短檢核；過了才一句帶過往下。答不出＝當微新重講＋對 lab。禁止「你應該會了」就整段跳過
+- **讀碼順序**：Domain／Repo → `DependencyInjection`／`Program` → 一條 Endpoint → `HrApiFactory`；不要一次倒整包 Minimal API
 - **先帶寫法，再進考試**：本題會用到、還沒練過的寫法，必須先短帶才准出題
 - **開章／講觀念必帶題**：同則結尾就要有題；禁止只講觀念叫學生回「好了」才出題
 - 一則訊息以短為準；禁止地圖＋多段對照＋完整 Spec 堆成一堵牆
